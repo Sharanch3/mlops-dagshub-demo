@@ -6,8 +6,11 @@ from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score, confusion_matrix
 import matplotlib.pyplot as plt
 import seaborn as sns
+import dagshub
+dagshub.init(repo_owner='Sharanch3', repo_name='mlops-dagshub-demo', mlflow=True)
 
-mlflow.set_tracking_uri('http://localhost:5000')
+
+mlflow.set_tracking_uri('https://dagshub.com/Sharanch3/mlops-dagshub-demo.mlflow')
 
 #load data
 iris = load_iris()
